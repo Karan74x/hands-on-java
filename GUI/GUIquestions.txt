@@ -1,0 +1,137 @@
+1.  
+Swing – Student Registration Form [20 Marks]
+Design a Student Registration Form using Java Swing with the following components:
+  • JTextField for Student Name and Roll Number.
+  • JRadioButton for Gender selection (Male / Female) — use ButtonGroup.
+  • JComboBox for Division selection (A, B, C, D, E).
+  • JButton — 'Register' and 'Clear'.
+  • On clicking Register → display all entered details in a JTextArea below the form.
+  • On clicking Clear → reset all fields to their default/empty state.
+  • Use GridLayout for form fields arrangement inside a JFrame.
+(Covers: JFrame, JLabel, JTextField, JRadioButton, JComboBox, JTextArea, JButton, GridLayout, ActionListener)
+
+
+2. 
+Swing – Login Form [20 Marks]
+Design a Student Grade Manager using Java Swing:
+JTextField — enter student name
+JTextField — enter marks (out of 100)
+JButton — "Add Student" → validates input, calculates grade, adds to list
+JTextArea (scrollable) — displays all students with their marks & grade
+JButton — "Clear All" → clears the list
+JLabel — shows class average at the bottom
+Grade Logic:
+
+90–100 → A+, 80–89 → A, 70–79 → B, 60–69 → C, below 60 → F
+Layout: GridLayout for the input form fields + BorderLayout for the overall frame
+ 
+
+3.
+Swing – Simple Calculator [20 Marks]
+Design a Simple Calculator application using Java Swing:
+  • JTextField (non-editable) at the top to display input and result.
+  • Buttons arranged using GridLayout (4 rows x 4 columns): Digits 0–9, Operators (+, -, *, /), '=' button to compute result, 'C' button to clear.
+  • Implement ActionListener on all buttons.
+  • On pressing '=' → evaluate the expression and show result in JTextField.
+  • On pressing 'C' → clear the JTextField.
+  • Handle division by zero with an appropriate error message.
+
+
+4.
+Swing – Employee Payroll Form [20 Marks]
+Design an Employee Payroll Form using Java Swing:
+  • JTextField for Employee Name and Basic Salary.
+  • JComboBox for Department (HR, IT, Finance, Admin).
+  • JComboBox for Designation (Manager, Developer, Analyst, Clerk).
+  • JButton — 'Calculate Salary' and 'Reset'.
+  • JTextArea (non-editable, with JScrollPane) to display the salary slip.
+  • On Calculate: compute HRA = 20% of Basic, DA = 10% of Basic, Total = Basic + HRA + DA. Display all in JTextArea.
+  • On Reset → clear all fields.
+  • Use BorderLayout: form fields in CENTER, buttons in SOUTH.
+
+
+5.
+Swing – To-Do List Manager [20 Marks]
+Design a To-Do List Manager application using Java Swing:
+
+JTextField for entering a new task.
+JButton — 'Add Task' and 'Clear All'.
+JTextArea (non-editable) to display all added tasks, wrapped in JScrollPane.
+JLabel showing total task count (e.g., 'Total Tasks: 3').
+On 'Add Task' → append the task from JTextField into JTextArea with a serial number (e.g., 1. Buy Groceries), clear the JTextField, update the count in JLabel.
+On 'Clear All' → clear the JTextArea completely and reset count to 0.
+Use BorderLayout: input + button at NORTH, JTextArea at CENTER, count label at SOUTH.
+Expected Design:
+
+
+6.
+Swing – Temperature Converter [20 Marks]
+Design a Temperature Converter application using Java Swing:
+  • JTextField for entering the temperature value.
+  • JComboBox for selecting conversion: Celsius to Fahrenheit, Celsius to Kelvin, Fahrenheit to Celsius, Fahrenheit to Kelvin.
+  • JButton — 'Convert' and 'Clear'.
+  • JLabel to display the converted result with proper unit.
+  • JLabel to show error message for invalid input ('Please enter a valid number.').
+  • On Convert → parse input, apply correct formula, display rounded result in result label.
+  • On Clear → reset all fields.
+  • Use FlowLayout with appropriate spacing.
+
+Expected Output:
+
+
+7.
+Swing – Shopping List App [20 Marks]
+Design a Shopping List application using Java Swing:
+  • JTextField for item name and JTextField for quantity.
+  • JCheckBox — 'Mark as Urgent' (if checked, prefix item with [URGENT]).
+  • JButton — 'Add to Cart', 'Remove Selected', 'View Cart'.
+  • JList<String> with JScrollPane to display cart items.
+  • JLabel showing total items in cart.
+  • On Add to Cart → add 'ItemName - Qty: X' (or '[URGENT] ItemName - Qty: X') to JList.
+  • On Remove Selected → remove selected item from list.
+  • On View Cart → display all items in a JOptionPane message dialog.
+  • Use BorderLayout or GridBagLayout.
+
+
+
+8.
+Swing – Color Theme Changer [20 Marks]
+Design a Color Theme Changer application using Java Swing:
+  • JLabel at the top displaying 'Select a Theme'.
+  • JComboBox with 5 color themes: Default (White), Ocean Blue, Sunset Orange, Forest Green, Lavender.
+  • A large JPanel (center area) that changes its background color based on the selected theme.
+  • JButton — 'Apply Theme' to apply the selected color.
+  • JButton — 'Reset' to restore the panel to white background.
+  • JLabel at the bottom displaying the currently applied theme name.
+  • On selecting from JComboBox and clicking Apply → update JPanel background and bottom JLabel.
+  • Use BorderLayout for overall arrangement.
+
+Expected Output: 
+
+
+9.
+Swing – Quiz Application [20 Marks]
+Design a Simple Quiz Application using Java Swing with 3 multiple-choice questions (Java-based):
+  • JLabel to display the question number and question text.
+  • 4 JRadioButton options for each question (use ButtonGroup).
+  • JButton — 'Next' and 'Submit'.
+  • JLabel to display the final score after Submit is clicked.
+  • Logic:
+      – Store questions, options, and correct answers in arrays.
+      – On 'Next' → validate selection, move to next question, update question and options.
+      – On 'Submit' → calculate total score out of 3 and display it.
+  • Use BorderLayout: question at NORTH, options at CENTER, buttons at SOUTH.
+
+
+10.
+Swing – Color Theme Changer [20 Marks]
+Design a Color Theme Changer application using Java Swing:
+  • JLabel at the top displaying 'Select a Theme'.
+  • JComboBox with 5 color themes: Default (White), Ocean Blue, Sunset Orange, Forest Green, Lavender.
+  • A large JPanel (center area) that changes its background color based on the selected theme.
+  • JButton — 'Apply Theme' to apply the selected color.
+  • JButton — 'Reset' to restore the panel to white background.
+  • JLabel at the bottom displaying the currently applied theme name.
+  • On selecting from JComboBox and clicking Apply → update JPanel background and bottom JLabel.
+  • Use BorderLayout for overall arrangement.
+

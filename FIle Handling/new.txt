@@ -1,0 +1,2 @@
+Hello Print
+Fast Writing using buffer
